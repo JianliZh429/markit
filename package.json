@@ -27,7 +27,7 @@
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage",
     "clean": "rm -rf build dist",
-    "package": "npm run package:mac && npm run package:linux",
+    "package": "npm run package:mac && npm run package:linux && npm run build:extension && (cd vscode-extension && npx @vscode/vsce package --no-dependencies --allow-missing-repository)",
     "package:mac": "npm run package:mac-intel && npm run package:mac-apple",
     "package:mac-intel": "npx electron-packager . Markit --platform=darwin --arch=x64 --icon=markit/assets/images/markit.icns --out=build/ --overwrite",
     "package:mac-apple": "npx electron-packager . Markit --platform=darwin --arch=arm64 --icon=markit/assets/images/markit.icns --out=build/ --overwrite",

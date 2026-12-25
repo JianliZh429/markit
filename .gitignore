@@ -133,3 +133,4 @@ build
 .tool-versions
 .idea
 .vscode
+*.vsix
