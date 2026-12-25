@@ -149,7 +149,7 @@ const wordCountModule = new WordCountModule(
 $tocCloseBtn.addEventListener("click", () => {
   tocModule.hide();
   // Show Explorer when TOC is closed
-  $explorer.style.display = "block";
+  $explorer.style.display = "flex";
 });
 
 // Update TOC and Word Count when editor content changes
@@ -401,7 +401,7 @@ function toggleToc(): void {
     $explorer.style.display = "none";
   } else {
     // TOC is now hidden, show Explorer
-    $explorer.style.display = "block";
+    $explorer.style.display = "flex";
   }
   
   // Update TOC content when toggled
@@ -696,7 +696,7 @@ ipcOn("new-file-created", async (filePath: string) => {
 
 ipcOn("toggle-explorer", () => {
   if ($explorer.style.display === "none") {
-    $explorer.style.display = "block";
+    $explorer.style.display = "flex";
   } else {
     $explorer.style.display = "none";
   }
